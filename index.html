@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <div class = "container">
+        <header class = "app-header">
+            <h1>Weather App</h1>
+            <p>check the weather in your city</p>
+        </header>
+        <div class = "search-box">
+            <input type  ="text" id = "city-input" placeholder ="enter city name...">
+            <button id = "search-btn">Search button</button>
+        </div>
+
+
+        <div class = "weather-card">
+            <h2 id = "city-name">Bengaluru</h2>
+<div class = "weather-icon">
+    <img src = "https://openweathermap.org/img/wn/01d@2x.png" alt = "weather icon">
+
+</div>
+<h1 id = "temperature">28°C</h1>
+ <p id="description">Clear Sky</p>
+        </div>
+      
+
+        <div class = "weather-details">
+
+            <div class = "detail-box">
+               <h3>Humidity</h3> 
+               <p id="humidity">65%</p>
+            </div>
+
+             <div class = "detail-box">
+               <h3>Wind Speed</h3> 
+               <p id="wind-speed">4.5 m/s</p>
+            </div>
+
+
+             <div class = "detail-box">
+               <h3>Feels Like</h3> 
+               <p id="feels-like">30°C</p>
+            </div>
+
+        </div>
+
+    
+<div class="forecast-section">
+
+    <h2>5-Day Forecast</h2>
+
+    <div class="forecast-container" id="forecast-container">
+
+    </div>
+
+</div>
+<script src="config.js"></script>
+  <script src ="script.js"></script>  
+</body>
+</html>
